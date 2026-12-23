@@ -45,5 +45,28 @@ int main()
 
     cout << "Max: " << get_max_val_from_num_list(user_num_list) << endl;
 
+    // create empty list, ask user to give numbers until they give 0, print max
+
+    bool ask_user_for_nums = true;
+    vector<int> user_num_list_2;
+
+    while (ask_user_for_nums)
+    {
+        int input_number;
+        cout << "Enter a number (0 to stop): ";
+        cin >> input_number;
+
+        if (input_number == 0)
+        {
+            ask_user_for_nums = false;
+        }
+        else
+        {
+            user_num_list_2.push_back(input_number);
+        }
+    }
+
+    cout << "Max: " << get_max_val_from_num_list(user_num_list_2) << endl;
+
     return 0;
 }
